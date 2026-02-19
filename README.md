@@ -52,7 +52,7 @@ A full-stack application for browsing and reviewing AISAP Echo studies. This pro
 ```bash
 # Clone the repository
 git clone <repository-url>
-cd echo-study-project
+cd project-echo-studies-dashboard
 
 # Install backend dependencies
 cd server
